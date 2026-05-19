@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Bartın City Guide</string>
+    <string name="welcome_text">Welcome to Bartın</string>
+    <string name="login_button">Explore City</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="home_title">Top Places</string>
+    <string name="place_1_name">Amasra</string>
+    <string name="place_1_desc">A beautiful coastal town with historic sights.</string>
+    <string name="place_2_name">İnkumu</string>
+    <string name="place_2_desc">A popular beach with golden sands and clear water.</string>
+</resources>
